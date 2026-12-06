@@ -196,11 +196,11 @@
 
         /* ─── HERO ─── */
         #hero {
-            min-height: 100vh;
+            min-height: 72vh;
             background: var(--dark);
             display: flex;
             align-items: center;
-            padding: 120px 5% 80px;
+            padding: 100px 5% 60px;
             position: relative;
             overflow: hidden;
         }
@@ -256,7 +256,7 @@
         }
 
         .hero-title {
-            font-size: clamp(42px, 7vw, 86px);
+            font-size: clamp(36px, 5.5vw, 70px);
             font-weight: 900;
             line-height: 1.0;
             color: var(--white);
@@ -268,9 +268,9 @@
         .hero-title .accent-blue { color: var(--blue-light); }
 
         .hero-subtitle {
-            font-size: clamp(17px, 2.2vw, 21px);
+            font-size: clamp(15px, 1.8vw, 18px);
             color: rgba(255,255,255,0.6);
-            max-width: 580px;
+            max-width: 540px;
             margin: 0 auto 48px;
             line-height: 1.65;
         }
@@ -750,22 +750,102 @@
             .steps::before { display: none; }
         }
 
+        /* ─── PLATFORMS STRIPE ─── */
+        .platforms-stripe {
+            background: var(--blue);
+            padding: 13px 5%;
+        }
+        .platforms-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .platforms-label {
+            color: rgba(255,255,255,0.65);
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        .platforms-list {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .platforms-list span {
+            color: rgba(255,255,255,0.9);
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .platforms-list .dot {
+            color: rgba(255,255,255,0.3);
+            font-weight: 300;
+        }
+
         /* ─── FOOTER ─── */
         footer {
             background: #060E1C;
-            padding: 28px 5%;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .footer-top {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 48px;
+            padding: 56px 5% 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-brand-name {
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+        .footer-brand-desc {
+            color: rgba(255,255,255,0.4);
+            font-size: 13px;
+            line-height: 1.7;
+            max-width: 320px;
+        }
+        .footer-col h5 {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: rgba(255,255,255,0.4);
+            margin-bottom: 16px;
+        }
+        .footer-col a, .footer-col p {
+            display: block;
+            color: rgba(255,255,255,0.55);
+            font-size: 13px;
+            line-height: 1.6;
+            text-decoration: none;
+            margin-bottom: 8px;
+        }
+        .footer-col a:hover { color: rgba(255,255,255,0.9); }
+        .footer-col p { cursor: default; }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding: 18px 5%;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-top: 1px solid rgba(255,255,255,0.05);
+            gap: 12px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
         }
-
         .footer-text {
-            color: rgba(255,255,255,0.35);
-            font-size: 14px;
+            color: rgba(255,255,255,0.3);
+            font-size: 12px;
         }
-
-        .footer-text strong { color: rgba(255,255,255,0.7); }
+        .footer-text strong { color: rgba(255,255,255,0.55); }
 
         /* ─── RESPONSIVE ─── */
         @media (max-width: 900px) {
@@ -800,9 +880,16 @@
                 grid-template-columns: 1fr 1fr;
             }
 
-            footer {
+            .footer-top {
+                grid-template-columns: 1fr 1fr;
+                gap: 32px;
+            }
+            .footer-brand {
+                grid-column: 1 / -1;
+            }
+            .footer-bottom {
                 flex-direction: column;
-                gap: 10px;
+                gap: 6px;
                 text-align: center;
             }
         }
@@ -860,12 +947,30 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 </section>
 
+<!-- ─── PLATFORMS STRIPE ─── -->
+<div class="platforms-stripe">
+    <div class="platforms-inner">
+        <span class="platforms-label">We run campaigns on</span>
+        <div class="platforms-list">
+            <span>Google Ads</span>
+            <span class="dot">·</span>
+            <span>Meta Ads</span>
+            <span class="dot">·</span>
+            <span>LinkedIn Ads</span>
+            <span class="dot">·</span>
+            <span>ChatGPT Ads</span>
+            <span class="dot">·</span>
+            <span>TikTok Ads</span>
+        </div>
+    </div>
+</div>
+
 <!-- ─── ABOUT ─── -->
 <section id="about">
     <div class="about-intro">
         <div class="section-label">What We Do</div>
         <h2 class="section-title">We use <span class="accent">AI</span> to make your ads work harder.</h2>
-        <p>Mytheon Technologies is an AI-first marketing company. We combine Claude Skills, custom AI workflows and deep platform expertise to optimise PPC campaigns at scale, from creatives and bid strategies to budget allocation and analytics.</p>
+        <p>Mytheon Technologies is an AI-first marketing company. We combine Claude Skills, custom AI workflows and deep platform expertise to <strong>optimise PPC campaigns at scale</strong>, from creatives and bid strategies to budget allocation and analytics.</p>
         <a href="#products" class="btn-primary">Our Services</a>
     </div>
     <div class="feature-grid">
@@ -882,7 +987,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="feature-item">
             <div class="feature-emoji">🎯</div>
             <div class="feature-title">Full-Cycle PPC</div>
-            <div class="feature-desc">Creatives, bids, budgets, and analytics — optimised continuously.</div>
+            <div class="feature-desc">Creatives, bids, budgets, and analytics, optimised continuously.</div>
         </div>
         <div class="feature-item">
             <div class="feature-emoji">⚡</div>
@@ -906,12 +1011,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="advantage-item">
                     <div class="advantage-icon">⚡</div>
                     <div class="advantage-title">Faster Decisions</div>
-                    <div class="advantage-desc">Faster decisions. Smarter spend. More revenue — with AI at the core of every move.</div>
+                    <div class="advantage-desc">Faster decisions. Smarter spend. More revenue, with AI at the core of every move.</div>
                 </div>
                 <div class="advantage-item">
                     <div class="advantage-icon">🌐</div>
                     <div class="advantage-title">5 Platforms</div>
-                    <div class="advantage-desc">Google · Meta · LinkedIn · ChatGPT · TikTok — full-cycle optimisation across every channel.</div>
+                    <div class="advantage-desc">Google · Meta · LinkedIn · ChatGPT · TikTok, full-cycle optimisation across every channel.</div>
                 </div>
             </div>
         </div>
@@ -929,19 +1034,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="service-card-h">
             <div class="service-main">
-                <div class="product-tag">Done For You / Consulting</div>
+                <div class="product-tag">DO MORE WITH LESS</div>
                 <h3 class="product-name">AI PPC <span>Optimisation</span></h3>
-                <p class="product-desc">We manage and optimise your paid campaigns across Google, Meta, LinkedIn, ChatGPT, and TikTok Ads using AI-first workflows — from creative strategy and bid management to full budget optimisation.</p>
+                <p class="product-desc"><strong>We manage and optimise your paid campaigns</strong> across Google, Meta, LinkedIn, ChatGPT, and TikTok Ads using AI-first workflows, from creative strategy and bid management to full budget optimisation.</p>
                 <a href="#contact" class="product-link">Contact Us →</a>
             </div>
             <div class="service-features-panel">
                 <h4>What's Included</h4>
                 <ul>
                     <li>Google Ads management & optimisation</li>
-                    <li>Meta Ads — Facebook & Instagram</li>
+                    <li>Meta Ads creatives and optimisation</li>
                     <li>LinkedIn & TikTok Ads</li>
                     <li>ChatGPT Ads</li>
-                    <li>Creative strategy & A/B testing</li>
+                    <li>AI-Powered Analytics</li>
                     <li>Bid strategy & budget optimisation</li>
                 </ul>
             </div>
@@ -951,7 +1056,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="service-main">
                 <div class="product-tag">Data & Insights</div>
                 <h3 class="product-name">AI Marketing <span>Analytics</span></h3>
-                <p class="product-desc">We build custom AI-powered dashboards and analytics workflows that transform your marketing data into clear, actionable insights — so you can make accurate decisions, faster.</p>
+                <p class="product-desc"><strong>We build custom AI-powered dashboards and analytics workflows</strong> that transform your marketing data into clear, actionable insights, so you can make accurate decisions, faster.</p>
                 <a href="#contact" class="product-link">Contact Us →</a>
             </div>
             <div class="service-features-panel">
@@ -975,7 +1080,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="contact-grid">
         <div class="contact-left">
             <div class="section-label" style="color: var(--gold)">Contact</div>
-            <h2 class="section-title">Ready to grow <span class="accent">faster</span> with AI?</h2>
+            <h2 class="section-title">Do more <span class="accent">with less.</span></h2>
             <p>Reach out via WhatsApp and let's talk about your campaigns.</p>
         </div>
         <div class="contact-items">
@@ -1006,9 +1111,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- ─── FOOTER ─── -->
 <footer>
-    <div class="footer-text">© 2026 <strong>MYTHEON TECHNOLOGIES</strong>. All rights reserved.</div>
-    <div class="footer-text">Made with ❤️ in Kazakhstan</div>
-    <div class="footer-text">133/1 Gagarin Avenue, Almaty &nbsp;·&nbsp; <a href="/privacy-policy/" style="color:rgba(255,255,255,0.35);text-decoration:none;" onmouseover="this.style.color='rgba(255,255,255,0.7)'" onmouseout="this.style.color='rgba(255,255,255,0.35)'">Privacy Policy</a></div>
+    <div class="footer-top">
+        <div class="footer-brand">
+            <div class="footer-brand-name">MYTHEON TECHNOLOGIES</div>
+            <p class="footer-brand-desc">AI-first performance marketing for SaaS, B2B, and eCommerce. We optimise your PPC campaigns at scale using AI workflows, from creatives and bid strategies to analytics and attribution.</p>
+        </div>
+        <div class="footer-col">
+            <h5>Company</h5>
+            <a href="#about">About</a>
+            <a href="#products">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="/privacy-policy/">Privacy Policy</a>
+        </div>
+        <div class="footer-col">
+            <h5>Contact</h5>
+            <a href="https://wa.me/77754227619" target="_blank" rel="noopener">WhatsApp</a>
+            <p>133/1 Gagarin Avenue<br>Almaty, Kazakhstan</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="footer-text">© 2026 <strong>MYTHEON TECHNOLOGIES</strong>. All rights reserved.</div>
+        <div class="footer-text">Made with ❤️ in Kazakhstan</div>
+    </div>
 </footer>
 
 <script>
