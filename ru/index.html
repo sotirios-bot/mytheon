@@ -181,16 +181,21 @@
         }
 
         .lang-btn {
-            color: rgba(255,255,255,0.5);
             text-decoration: none;
-            font-size: 18px;
-            font-weight: 700;
             padding: 4px 8px;
             border-radius: 6px;
-            letter-spacing: 0;
             transition: background 0.2s, opacity 0.2s;
-            opacity: 0.55;
+            opacity: 0.6;
             line-height: 1;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .lang-btn img {
+            height: 14px;
+            width: auto;
+            border-radius: 2px;
+            display: block;
         }
 
         .lang-btn:hover  { opacity: 1; background: rgba(255,255,255,0.1); }
@@ -734,9 +739,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="#products">Услуги</a>
         <a href="#contact">Контакты</a>
         <div class="lang-switcher">
-            <a href="/" class="lang-btn" title="English">🇬🇧</a>
-            <a href="/ru/" class="lang-btn active" title="Русский">🇷🇺</a>
-            <a href="/kk/" class="lang-btn" title="Қазақша">🇰🇿</a>
+            <a href="/" class="lang-btn" title="English"><img src="https://flagcdn.com/w20/gb.png" alt="EN"></a>
+            <a href="/ru/" class="lang-btn active" title="Русский"><img src="https://flagcdn.com/w20/ru.png" alt="RU"></a>
+            <a href="/kk/" class="lang-btn" title="Қазақша"><img src="https://flagcdn.com/w20/kz.png" alt="KK"></a>
         </div>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Открыть меню">
