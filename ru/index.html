@@ -18,6 +18,7 @@
     <link rel="alternate" hreflang="kk"        href="https://mytheon.co/kk/">
     <link rel="alternate" hreflang="x-default" href="https://mytheon.co/">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/6.6.6/css/flag-icons.min.css">
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -191,12 +192,11 @@
             align-items: center;
         }
 
-        .lang-btn img {
-            width: 24px;
-            height: 16px;
-            object-fit: cover;
+        .lang-btn .fi {
+            width: 22px;
+            height: 15px;
             border-radius: 3px;
-            display: block;
+            background-size: cover;
         }
 
         .lang-btn:hover  { opacity: 1; background: rgba(255,255,255,0.1); }
@@ -740,9 +740,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="#products">Услуги</a>
         <a href="#contact">Контакты</a>
         <div class="lang-switcher">
-            <a href="/" class="lang-btn" title="English"><img src="https://flagcdn.com/gb.svg" alt="EN"></a>
-            <a href="/ru/" class="lang-btn active" title="Русский"><img src="https://flagcdn.com/ru.svg" alt="RU"></a>
-            <a href="/kk/" class="lang-btn" title="Қазақша"><img src="https://flagcdn.com/kz.svg" alt="KK"></a>
+            <a href="/" class="lang-btn" title="English"><span class="fi fi-gb"></span></a>
+            <a href="/ru/" class="lang-btn active" title="Русский"><span class="fi fi-ru"></span></a>
+            <a href="/kk/" class="lang-btn" title="Қазақша"><span class="fi fi-kz"></span></a>
         </div>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Открыть меню">
