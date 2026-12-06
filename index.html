@@ -533,10 +533,9 @@
         }
 
         .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 80px;
-            align-items: start;
+            max-width: 640px;
+            margin: 0 auto;
+            text-align: center;
         }
 
         .contact-left .section-title { color: var(--white); }
@@ -870,8 +869,7 @@
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
 
-            .about-grid,
-            .contact-grid {
+            .about-grid {
                 grid-template-columns: 1fr;
                 gap: 48px;
             }
@@ -938,7 +936,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             Your PPC campaigns,<br><span class="accent">optimised by AI.</span>
         </h1>
         <p class="hero-subtitle">
-            We build AI-first, performance marketing workflows for SaaS, B2B, and eCommerce companies that want to <strong>do more with less!</strong>
+            We build AI-first, performance marketing workflows for SaaS, B2B, and eCommerce companies that want to <strong style="color: white;">do more with less!</strong>
         </p>
         <div class="hero-cta">
             <a href="#contact" class="btn-primary btn-large">Contact</a>
@@ -1001,7 +999,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div style="position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(19,70,200,0.2) 0%, transparent 65%); top: 50%; left: 50%; transform: translate(-50%,-50%); pointer-events: none;"></div>
         <div style="position: relative; z-index: 1;">
             <div class="section-label" style="color: var(--gold)">The AI Advantage</div>
-            <h2 style="font-size: clamp(28px,4vw,46px); font-weight: 900; color: white; letter-spacing: -1.5px; margin-bottom: 56px; line-height: 1.1;">Stop guessing. <span style="color: var(--gold)">Start winning.</span></h2>
+            <h2 style="font-size: clamp(28px,4vw,46px); font-weight: 900; color: white; letter-spacing: -1.5px; margin-bottom: 56px; line-height: 1.1;">Do more <span style="color: var(--gold)">with less.</span></h2>
             <div class="advantage-grid">
                 <div class="advantage-item">
                     <div class="advantage-icon">🤖</div>
@@ -1015,7 +1013,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="advantage-item">
                     <div class="advantage-icon">🌐</div>
-                    <div class="advantage-title">5 Platforms</div>
+                    <div class="advantage-title">All PPC Platforms</div>
                     <div class="advantage-desc">Google · Meta · LinkedIn · ChatGPT · TikTok, full-cycle optimisation across every channel.</div>
                 </div>
             </div>
@@ -1082,29 +1080,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="section-label" style="color: var(--gold)">Contact</div>
             <h2 class="section-title">Do more <span class="accent">with less.</span></h2>
             <p>Reach out via WhatsApp and let's talk about your campaigns.</p>
-        </div>
-        <div class="contact-items">
-            <div class="contact-item">
-                <div class="contact-icon">💬</div>
-                <div class="contact-detail">
-                    <h4>WhatsApp</h4>
-                    <a href="https://wa.me/77754227619" target="_blank" rel="noopener">+7 775 422 7619</a>
-                </div>
-            </div>
-            <div class="contact-item">
-                <div class="contact-icon">📍</div>
-                <div class="contact-detail">
-                    <h4>Address</h4>
-                    <p>133/1 Gagarin Avenue<br>Almaty, Kazakhstan</p>
-                </div>
-            </div>
-            <div class="contact-item">
-                <div class="contact-icon">🏢</div>
-                <div class="contact-detail">
-                    <h4>Company</h4>
-                    <p>Mytheon Technologies</p>
-                </div>
-            </div>
+            <a href="https://wa.me/77754227619" target="_blank" rel="noopener" class="whatsapp-btn">
+                <span>💬</span> WhatsApp Us
+            </a>
         </div>
     </div>
 </section>
