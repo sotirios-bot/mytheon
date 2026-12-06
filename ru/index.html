@@ -183,16 +183,18 @@
         .lang-btn {
             color: rgba(255,255,255,0.5);
             text-decoration: none;
-            font-size: 12px;
+            font-size: 18px;
             font-weight: 700;
-            padding: 5px 10px;
+            padding: 4px 8px;
             border-radius: 6px;
-            letter-spacing: 0.5px;
-            transition: background 0.2s, color 0.2s;
+            letter-spacing: 0;
+            transition: background 0.2s, opacity 0.2s;
+            opacity: 0.55;
+            line-height: 1;
         }
 
-        .lang-btn:hover  { color: var(--white); background: rgba(255,255,255,0.1); }
-        .lang-btn.active { background: var(--blue); color: var(--white); }
+        .lang-btn:hover  { opacity: 1; background: rgba(255,255,255,0.1); }
+        .lang-btn.active { background: var(--blue); opacity: 1; }
 
         /* ─── HERO ─── */
         #hero {
@@ -732,9 +734,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="#products">Услуги</a>
         <a href="#contact">Контакты</a>
         <div class="lang-switcher">
-            <a href="/" class="lang-btn">EN</a>
-            <a href="/ru/" class="lang-btn active">RU</a>
-            <a href="/kk/" class="lang-btn">KK</a>
+            <a href="/" class="lang-btn" title="English">🇬🇧</a>
+            <a href="/ru/" class="lang-btn active" title="Русский">🇷🇺</a>
+            <a href="/kk/" class="lang-btn" title="Қазақша">🇰🇿</a>
         </div>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Открыть меню">
