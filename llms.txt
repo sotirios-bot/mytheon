@@ -1,20 +1,31 @@
 # Mytheon Technologies
 
-> Mytheon Technologies is an AI-first company specialising in developing and launching AI Tools for Central Asian Markets.
+> Mytheon Technologies is an AI-first performance marketing and analytics agency serving SaaS, B2B, and eCommerce companies globally.
+
+## About
+
+Mytheon Technologies helps businesses do more with less by applying AI automation to their paid advertising and analytics. We run and optimise PPC campaigns across Google Ads, Meta Ads, LinkedIn Ads, ChatGPT Ads, and TikTok Ads — combining AI-native workflows, real-time data, and full-service execution.
+
+## Services
+
+- **AI PPC Optimisation**: Full-cycle paid advertising management powered by AI — campaign setup, bidding, creative testing, and ongoing optimisation across all major ad platforms.
+- **AI Marketing Analytics**: Real-time reporting, attribution modelling, and performance insights that turn ad data into decisions.
 
 ## Pages
 
-- [Home](https://www.mytheon.co/): Main homepage — company overview, mission, products, and contact information.
+- [Home (English)](https://www.mytheon.co/): Company overview, services, and contact information.
 - [Home (Russian)](https://www.mytheon.co/ru/): Russian-language version of the homepage.
 - [Home (Kazakh)](https://www.mytheon.co/kk/): Kazakh-language version of the homepage.
-- [Privacy Policy](https://www.mytheon.co/privacy-policy/): Privacy policy for Mytheon Technologies products and services.
+- [Privacy Policy](https://www.mytheon.co/privacy-policy/): Privacy policy for Mytheon Technologies services.
 - [Privacy Policy (Russian)](https://www.mytheon.co/privacy-policy/ru/): Russian-language privacy policy.
+- [Privacy Policy (Kazakh)](https://www.mytheon.co/privacy-policy/kk/): Kazakh-language privacy policy.
 
-## Products
+## Ad Platforms We Work With
 
-- [PDFConvertMe.com](https://www.pdfconvertme.com/): Convert PDF files into editable formats — fast, accurate, and free.
+Google Ads, Meta Ads (Facebook & Instagram), LinkedIn Ads, ChatGPT Ads, TikTok Ads
 
 ## Contact
 
 - WhatsApp: +7 775 422 7619
 - Address: 133/1 Gagarin Avenue, Almaty, Kazakhstan
+- Website: https://www.mytheon.co/
