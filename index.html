@@ -1,1164 +1,487 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-KZ8R8SBP');</script>
-    <!-- End Google Tag Manager -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="SoNs23k_qOu4ovuJ0QA2KkQCWPnc2Afr2fpCKgQhMG8">
-    <title>Mytheon Technologies | AI-Powered PPC & Analytics</title>
-    <link rel="icon" type="image/png" href="/favicon-white.png">
-    <link rel="canonical" href="https://www.mytheon.co/">
-    <meta name="description" content="AI-first PPC management and analytics for SaaS, B2B &amp; eCommerce. We optimise campaigns across Google, Meta, LinkedIn, ChatGPT &amp; TikTok Ads — powered by AI.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.mytheon.co/">
-    <meta property="og:title" content="Mytheon Technologies | AI-Powered PPC &amp; Analytics">
-    <meta property="og:description" content="AI-first PPC management and analytics for SaaS, B2B &amp; eCommerce. We optimise campaigns across Google, Meta, LinkedIn, ChatGPT &amp; TikTok Ads — powered by AI.">
-    <meta property="og:site_name" content="Mytheon Technologies">
-    <meta property="og:locale" content="en_US">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Mytheon Technologies | AI-Powered PPC &amp; Analytics">
-    <meta name="twitter:description" content="AI-first PPC management and analytics for SaaS, B2B &amp; eCommerce. We optimise campaigns across Google, Meta, LinkedIn, ChatGPT &amp; TikTok Ads — powered by AI.">
-    <link rel="alternate" hreflang="en"        href="https://www.mytheon.co/">
-    <link rel="alternate" hreflang="ru"        href="https://www.mytheon.co/ru/">
-    <link rel="alternate" hreflang="kk"        href="https://www.mytheon.co/kk/">
-    <link rel="alternate" hreflang="x-default" href="https://www.mytheon.co/">
-    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Mytheon Technologies",
-      "description": "AI-first performance marketing and analytics for SaaS, B2B, and eCommerce companies.",
-      "url": "https://www.mytheon.co/",
-      "telephone": "+77754227619",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "133/1 Gagarin Avenue",
-        "addressLocality": "Almaty",
-        "addressCountry": "KZ"
-      },
-      "serviceType": ["PPC Management", "AI Marketing Analytics", "Performance Marketing", "PPC Optimisation"],
-      "areaServed": "Worldwide",
-      "availableLanguage": ["English", "Russian", "Kazakh"]
-    }
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/6.6.6/css/flag-icons.min.css">
-    <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-        :root {
-            --blue: #1346C8;
-            --blue-light: #2D5FE8;
-            --blue-pale: #EBF0FF;
-            --dark: #0A1628;
-            --dark-mid: #142040;
-            --white: #FFFFFF;
-            --gold: #F0A500;
-            --text-muted: #4A5A7A;
-        }
-
-        html { scroll-behavior: smooth; }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            background: var(--white);
-            color: var(--dark);
-            line-height: 1.6;
-        }
-
-        /* ─── NAV ─── */
-        nav {
-            position: fixed;
-            top: 0; left: 0; right: 0;
-            z-index: 100;
-            background: rgba(10, 22, 40, 0.96);
-            backdrop-filter: blur(14px);
-            border-bottom: 1px solid rgba(255,255,255,0.07);
-            padding: 0 5%;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            height: 72px;
-        }
-
-        .nav-logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-        }
-
-        .nav-logo img {
-            height: 42px;
-            width: auto;
-            filter: brightness(0) invert(1);
-        }
-
-        .logo-fallback {
-            display: none;
-            width: 42px;
-            height: 42px;
-            background: var(--blue);
-            border-radius: 8px;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 18px;
-            font-weight: 900;
-        }
-
-        .nav-brand {
-            color: var(--white);
-            font-size: 16px;
-            font-weight: 700;
-            letter-spacing: 0.4px;
-        }
-
-        .nav-brand span { color: var(--gold); }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-        }
-
-        .nav-links a {
-            color: rgba(255,255,255,0.65);
-            text-decoration: none;
-            font-size: 15px;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        .nav-links a:hover { color: var(--white); }
-
-        .btn-primary {
-            background: var(--blue);
-            color: var(--white);
-            border: none;
-            padding: 10px 22px;
-            border-radius: 8px;
-            font-size: 15px;
-            font-weight: 600;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            transition: background 0.2s, transform 0.15s;
-        }
-
-        .btn-primary:hover {
-            background: var(--blue-light);
-            transform: translateY(-1px);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: var(--white);
-            border: 2px solid rgba(255,255,255,0.28);
-            padding: 12px 24px;
-            border-radius: 8px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            transition: border-color 0.2s, background 0.2s;
-        }
-
-        .btn-secondary:hover {
-            border-color: rgba(255,255,255,0.6);
-            background: rgba(255,255,255,0.05);
-        }
-
-        .btn-large { padding: 14px 32px; font-size: 16px; border-radius: 10px; }
-
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-            background: none;
-            border: none;
-            padding: 4px;
-        }
-
-        .hamburger span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: white;
-            border-radius: 2px;
-            transition: all 0.3s;
-        }
-
-        /* ─── LANG SWITCHER ─── */
-        .lang-switcher {
-            display: flex;
-            gap: 2px;
-            background: rgba(255,255,255,0.07);
-            border-radius: 8px;
-            padding: 3px;
-            flex-shrink: 0;
-        }
-
-        .lang-btn {
-            text-decoration: none;
-            padding: 4px 8px;
-            border-radius: 6px;
-            transition: background 0.2s, opacity 0.2s;
-            opacity: 0.6;
-            line-height: 1;
-            display: inline-flex;
-            align-items: center;
-        }
-
-        .lang-btn .fi {
-            width: 22px;
-            height: 15px;
-            border-radius: 3px;
-            background-size: cover;
-        }
-
-        .lang-btn:hover  { opacity: 1; background: rgba(255,255,255,0.1); }
-        .lang-btn.active { background: var(--blue); opacity: 1; }
-
-        /* ─── HERO ─── */
-        #hero {
-            min-height: 72vh;
-            background: var(--dark);
-            display: flex;
-            align-items: center;
-            padding: 100px 5% 60px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        #hero::before {
-            content: '';
-            position: absolute;
-            width: 900px; height: 900px;
-            background: radial-gradient(circle, rgba(19,70,200,0.22) 0%, transparent 68%);
-            top: -250px; right: -200px;
-            pointer-events: none;
-        }
-
-        #hero::after {
-            content: '';
-            position: absolute;
-            width: 600px; height: 600px;
-            background: radial-gradient(circle, rgba(240,165,0,0.07) 0%, transparent 70%);
-            bottom: -80px; left: -80px;
-            pointer-events: none;
-        }
-
-        .hero-content {
-            max-width: 860px;
-            width: 100%;
-            position: relative;
-            z-index: 1;
-            text-align: center;
-            margin: 0 auto;
-        }
-
-        .hero-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(19,70,200,0.18);
-            border: 1px solid rgba(19,70,200,0.38);
-            color: #8AB0F5;
-            font-size: 12px;
-            font-weight: 700;
-            padding: 6px 14px;
-            border-radius: 100px;
-            margin-bottom: 28px;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
-
-        .hero-badge::before {
-            content: '';
-            width: 6px; height: 6px;
-            background: var(--blue-light);
-            border-radius: 50%;
-        }
-
-        .hero-title {
-            font-size: clamp(36px, 5.5vw, 70px);
-            font-weight: 900;
-            line-height: 1.0;
-            color: var(--white);
-            letter-spacing: -2px;
-            margin-bottom: 24px;
-        }
-
-        .hero-title .accent      { color: var(--gold); }
-        .hero-title .accent-blue { color: var(--blue-light); }
-
-        .hero-subtitle {
-            font-size: clamp(15px, 1.8vw, 18px);
-            color: rgba(255,255,255,0.6);
-            max-width: 540px;
-            margin: 0 auto 48px;
-            line-height: 1.65;
-        }
-
-        .hero-cta { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; justify-content: center; }
-
-        /* ─── SHARED SECTION STYLES ─── */
-        .section-label {
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 2.5px;
-            text-transform: uppercase;
-            color: var(--blue);
-            margin-bottom: 14px;
-        }
-
-        .section-title {
-            font-size: clamp(30px, 4.5vw, 54px);
-            font-weight: 900;
-            line-height: 1.08;
-            letter-spacing: -1.5px;
-            color: var(--dark);
-            margin-bottom: 24px;
-        }
-
-        .section-title .accent { color: var(--blue); }
-
-        /* ─── ABOUT ─── */
-        #about {
-            padding: 100px 5%;
-            background: var(--white);
-        }
-
-        .about-intro {
-            max-width: 680px;
-            margin: 0 auto 56px;
-            text-align: center;
-        }
-
-        .about-intro p {
-            font-size: 17px;
-            color: var(--text-muted);
-            line-height: 1.75;
-            margin-bottom: 32px;
-        }
-
-        .feature-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            max-width: 1100px;
-            margin: 0 auto;
-            border: 1px solid rgba(19,70,200,0.12);
-            border-radius: 20px;
-            overflow: hidden;
-        }
-
-        .feature-item {
-            padding: 36px 28px;
-            border-right: 1px solid rgba(19,70,200,0.1);
-            transition: background 0.2s;
-        }
-
-        .feature-item:last-child { border-right: none; }
-        .feature-item:hover { background: var(--blue-pale); }
-
-        .feature-emoji { font-size: 28px; margin-bottom: 16px; }
-
-        .feature-title {
-            font-size: 15px;
-            font-weight: 800;
-            color: var(--dark);
-            margin-bottom: 8px;
-            letter-spacing: -0.2px;
-        }
-
-        .feature-desc {
-            font-size: 13px;
-            color: var(--text-muted);
-            line-height: 1.6;
-        }
-
-        /* ─── ADVANTAGE ─── */
-        .advantage-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            max-width: 900px;
-            margin: 48px auto 0;
-        }
-
-        .advantage-item {
-            padding: 0 40px;
-            border-right: 1px solid rgba(255,255,255,0.1);
-        }
-
-        .advantage-item:last-child { border-right: none; }
-
-        .advantage-icon {
-            font-size: 36px;
-            margin-bottom: 16px;
-        }
-
-        .advantage-title {
-            font-size: 18px;
-            font-weight: 800;
-            color: var(--white);
-            margin-bottom: 10px;
-            letter-spacing: -0.3px;
-        }
-
-        .advantage-desc {
-            font-size: 14px;
-            color: rgba(255,255,255,0.5);
-            line-height: 1.65;
-        }
-
-        /* ─── SERVICES ─── */
-        .services-list {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .service-card-h {
-            background: var(--white);
-            border-radius: 20px;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            overflow: hidden;
-            border: 1px solid rgba(19,70,200,0.1);
-            transition: box-shadow 0.25s;
-        }
-
-        .service-card-h:hover { box-shadow: 0 20px 50px rgba(19,70,200,0.12); }
-
-        .service-main {
-            padding: 48px 44px;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .service-features-panel {
-            padding: 48px 44px;
-            background: var(--blue-pale);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .service-features-panel h4 {
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: var(--blue);
-            margin-bottom: 20px;
-        }
-
-        .service-features-panel ul {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        .service-features-panel li {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 14px;
-            color: var(--dark);
-            font-weight: 500;
-        }
-
-        .service-features-panel li::before {
-            content: '✓';
-            width: 20px; height: 20px;
-            min-width: 20px;
-            background: var(--blue);
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 10px;
-            font-weight: 900;
-        }
-
-        @media (max-width: 768px) {
-            .feature-grid { grid-template-columns: 1fr 1fr; }
-            .feature-item { border-right: none; border-bottom: 1px solid rgba(19,70,200,0.1); }
-            .advantage-grid { grid-template-columns: 1fr; gap: 40px; }
-            .advantage-item { border-right: none; padding: 0; }
-            .service-card-h { grid-template-columns: 1fr; }
-        }
-
-        /* ─── SERVICES SECTION ─── */
-        #products {
-            padding: 100px 5%;
-            background: var(--white);
-        }
-
-        .products-header {
-            text-align: center;
-            max-width: 600px;
-            margin: 0 auto 60px;
-        }
-
-        .product-tag {
-            display: inline-block;
-            background: rgba(19,70,200,0.1);
-            color: var(--blue);
-            font-size: 11px;
-            font-weight: 700;
-            padding: 4px 11px;
-            border-radius: 100px;
-            margin-bottom: 18px;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        .product-name {
-            font-size: 28px;
-            font-weight: 800;
-            color: var(--dark);
-            margin-bottom: 14px;
-            letter-spacing: -0.5px;
-        }
-
-        .product-name span { color: var(--blue); }
-
-        .product-desc {
-            font-size: 15px;
-            color: var(--text-muted);
-            line-height: 1.7;
-            margin-bottom: 32px;
-            flex: 1;
-        }
-
-        .product-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--blue);
-            font-weight: 700;
-            font-size: 14px;
-            text-decoration: none;
-            transition: gap 0.2s;
-            margin-top: auto;
-        }
-
-        .product-link:hover { gap: 12px; }
-
-        /* ─── CONTACT ─── */
-        #contact {
-            padding: 100px 5%;
-            background: var(--dark);
-            color: var(--white);
-        }
-
-        .contact-grid {
-            max-width: 640px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .contact-left .section-title { color: var(--white); }
-        .contact-left .section-title .accent { color: var(--gold); }
-
-        .contact-left > p {
-            color: rgba(255,255,255,0.58);
-            font-size: 18px;
-            margin-bottom: 40px;
-            line-height: 1.75;
-        }
-
-        .whatsapp-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 12px;
-            background: #25D366;
-            color: white;
-            padding: 16px 30px;
-            border-radius: 12px;
-            text-decoration: none;
-            font-size: 17px;
-            font-weight: 700;
-            transition: opacity 0.2s, transform 0.2s;
-        }
-
-        .whatsapp-btn:hover { opacity: 0.88; transform: translateY(-2px); }
-
-        .contact-items {
-            display: flex;
-            flex-direction: column;
-            gap: 28px;
-            padding-top: 8px;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 18px;
-        }
-
-        .contact-icon {
-            width: 50px; height: 50px;
-            background: rgba(255,255,255,0.06);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 22px;
-            flex-shrink: 0;
-        }
-
-        .contact-detail h4 {
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: rgba(255,255,255,0.35);
-            margin-bottom: 5px;
-        }
-
-        .contact-detail a,
-        .contact-detail p {
-            color: var(--white);
-            text-decoration: none;
-            font-size: 17px;
-            font-weight: 600;
-            margin: 0;
-            line-height: 1.5;
-        }
-
-        .contact-detail a:hover { color: var(--gold); }
-
-        /* ─── MISSION ─── */
-        #mission {
-            padding: 100px 5%;
-            background: var(--dark);
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        #mission::before {
-            content: '';
-            position: absolute;
-            width: 700px; height: 700px;
-            background: radial-gradient(circle, rgba(19,70,200,0.18) 0%, transparent 65%);
-            top: 50%; left: 50%;
-            transform: translate(-50%, -50%);
-            pointer-events: none;
-        }
-
-        .mission-inner {
-            max-width: 820px;
-            margin: 0 auto;
-            position: relative;
-            z-index: 1;
-        }
-
-        .mission-quote {
-            font-size: clamp(26px, 4vw, 48px);
-            font-weight: 900;
-            line-height: 1.15;
-            letter-spacing: -1.5px;
-            color: var(--white);
-            margin-bottom: 32px;
-        }
-
-        .mission-quote .accent      { color: var(--gold); }
-        .mission-quote .accent-blue { color: #7AAAFF; }
-
-        .mission-sub {
-            font-size: 18px;
-            color: rgba(255,255,255,0.5);
-            max-width: 560px;
-            margin: 0 auto;
-            line-height: 1.7;
-        }
-
-        .mission-divider {
-            width: 48px;
-            height: 3px;
-            background: var(--gold);
-            margin: 32px auto;
-            border-radius: 2px;
-        }
-
-        /* ─── HOW IT WORKS ─── */
-        #how {
-            padding: 100px 5%;
-            background: var(--white);
-        }
-
-        .how-header {
-            text-align: center;
-            max-width: 600px;
-            margin: 0 auto 72px;
-        }
-
-        .steps {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 0;
-            max-width: 1000px;
-            margin: 0 auto;
-            position: relative;
-        }
-
-        .steps::before {
-            content: '';
-            position: absolute;
-            top: 36px;
-            left: calc(16.66% + 24px);
-            right: calc(16.66% + 24px);
-            height: 2px;
-            background: linear-gradient(90deg, var(--blue) 0%, var(--blue-light) 100%);
-            z-index: 0;
-        }
-
-        .step {
-            text-align: center;
-            padding: 0 28px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .step-number {
-            width: 72px; height: 72px;
-            background: var(--dark);
-            border: 3px solid var(--blue);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 24px;
-            font-weight: 900;
-            color: var(--white);
-            margin: 0 auto 28px;
-            position: relative;
-            transition: background 0.25s, border-color 0.25s;
-        }
-
-        .step:hover .step-number {
-            background: var(--blue);
-        }
-
-        .step-icon {
-            font-size: 26px;
-        }
-
-        .step-title {
-            font-size: 20px;
-            font-weight: 800;
-            color: var(--dark);
-            margin-bottom: 12px;
-            letter-spacing: -0.3px;
-        }
-
-        .step-desc {
-            font-size: 15px;
-            color: var(--text-muted);
-            line-height: 1.7;
-        }
-
-        @media (max-width: 768px) {
-            .steps {
-                grid-template-columns: 1fr;
-                gap: 48px;
-            }
-
-            .steps::before { display: none; }
-        }
-
-        /* ─── PLATFORMS STRIPE ─── */
-        .platforms-stripe {
-            background: var(--blue);
-            padding: 13px 5%;
-        }
-        .platforms-inner {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-        .platforms-label {
-            color: rgba(255,255,255,0.65);
-            font-size: 11px;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-        }
-        .platforms-list {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-        .platforms-list span {
-            color: rgba(255,255,255,0.9);
-            font-size: 13px;
-            font-weight: 600;
-        }
-        .platforms-list .dot {
-            color: rgba(255,255,255,0.3);
-            font-weight: 300;
-        }
-
-        /* ─── FOOTER ─── */
-        footer {
-            background: #060E1C;
-            border-top: 1px solid rgba(255,255,255,0.05);
-        }
-        .footer-top {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 48px;
-            padding: 56px 5% 40px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .footer-brand-name {
-            font-size: 15px;
-            font-weight: 800;
-            letter-spacing: 0.1em;
-            color: var(--white);
-            margin-bottom: 12px;
-        }
-        .footer-brand-desc {
-            color: var(--white);
-            font-size: 13px;
-            line-height: 1.7;
-            max-width: 320px;
-        }
-        .footer-col h5 {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--white);
-            margin-bottom: 16px;
-        }
-        .footer-col a, .footer-col p {
-            display: block;
-            color: var(--white);
-            font-size: 13px;
-            line-height: 1.6;
-            text-decoration: none;
-            margin-bottom: 8px;
-        }
-        .footer-col a:hover { opacity: 0.75; }
-        .footer-col p { cursor: default; }
-        .footer-bottom {
-            border-top: 1px solid rgba(255,255,255,0.1);
-            padding: 18px 5%;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            flex-wrap: wrap;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .footer-text {
-            color: var(--white);
-            font-size: 12px;
-        }
-        .footer-text strong { color: var(--white); }
-
-        /* ─── RESPONSIVE ─── */
-        @media (max-width: 900px) {
-            .products-grid {
-                grid-template-columns: 1fr;
-                max-width: 520px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 72px; left: 0; right: 0;
-                background: rgba(10, 22, 40, 0.98);
-                flex-direction: column;
-                padding: 24px 5% 32px;
-                gap: 20px;
-                border-bottom: 1px solid rgba(255,255,255,0.07);
-            }
-
-            .nav-links.open { display: flex; }
-            .hamburger { display: flex; }
-
-            .about-grid {
-                grid-template-columns: 1fr;
-                gap: 48px;
-            }
-
-            .about-pillars {
-                grid-template-columns: 1fr 1fr;
-            }
-
-            .footer-top {
-                grid-template-columns: 1fr 1fr;
-                gap: 32px;
-            }
-            .footer-brand {
-                grid-column: 1 / -1;
-            }
-            .footer-bottom {
-                flex-direction: column;
-                gap: 6px;
-                text-align: center;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .hero-cta { flex-direction: column; }
-            .hero-cta a { width: 100%; justify-content: center; }
-            .about-stats { grid-template-columns: 1fr 1fr; }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-First Performance Marketing Workflows | Mytheon</title>
+  <meta name="description" content="Mytheon Technologies builds AI-first performance marketing workflows for SaaS, B2B, eCommerce and content creation. We help companies do more with less.">
+  <meta name="theme-color" content="#F7F4EE">
+  <link rel="canonical" href="https://www.mytheon.co/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.mytheon.co/">
+  <meta property="og:title" content="Mytheon Technologies: AI-First Performance Marketing Workflows">
+  <meta property="og:description" content="We build AI-first performance marketing workflows for SaaS, B2B, eCommerce and content creation.">
+  <meta property="og:image" content="https://www.mytheon.co/og-image.png">
+  <meta property="og:site_name" content="Mytheon Technologies">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mytheon Technologies: AI-First Performance Marketing Workflows">
+  <meta name="twitter:description" content="We build AI-first performance marketing workflows for SaaS, B2B, eCommerce and content creation.">
+  <meta name="twitter:image" content="https://www.mytheon.co/og-image.png">
+
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="en" href="https://www.mytheon.co/">
+  <link rel="alternate" hreflang="ru" href="https://www.mytheon.co/ru/">
+  <link rel="alternate" hreflang="kk" href="https://www.mytheon.co/kk/">
+  <link rel="alternate" hreflang="x-default" href="https://www.mytheon.co/">
+
+  <link rel="stylesheet" href="/style.css">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Mytheon Technologies",
+    "url": "https://www.mytheon.co",
+    "description": "AI-first performance marketing workflows for SaaS, B2B, eCommerce and content creation.",
+    "serviceType": ["AI marketing workflows","Performance marketing","PPC management","Marketing analytics","Content creation workflows"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "133/1 Gagarin Avenue",
+      "addressLocality": "Almaty",
+      "addressCountry": "KZ"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "telephone": "+77754227619"
+    },
+    "areaServed": "Worldwide",
+    "availableLanguage": ["English","Russian","Kazakh"]
+  }
+  </script>
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-KZ8R8SBP');</script>
+  <!-- End Google Tag Manager -->
 </head>
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZ8R8SBP"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZ8R8SBP"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
-<!-- ─── NAV ─── -->
-<nav>
-    <a href="/" class="nav-logo">
-        <img src="Mytheon%20Technologies.png" alt="Mytheon Technologies"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="logo-fallback">M</div>
-        <span class="nav-brand">MYTHEON <span>TECHNOLOGIES</span></span>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- ── Header ── -->
+  <header>
+    <div class="container header-inner">
+      <a href="/" class="nav-logo" aria-label="Mytheon Technologies — home">
+        <div class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+            <path d="M11 2L19.5 7V15L11 20L2.5 15V7L11 2Z" fill="white" fill-opacity=".95"/>
+          </svg>
+        </div>
+        <span class="wordmark">MYTHEON TECHNOLOGIES</span>
+      </a>
+
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#offer">What we offer</a></li>
+          <li><a class="nav-link" href="#how">How we work</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-switcher" aria-label="Language">
+          <a class="lang-opt active" href="/" aria-current="true" hreflang="en">EN</a>
+          <a class="lang-opt" href="/ru/" hreflang="ru">RU</a>
+          <a class="lang-opt" href="/kk/" hreflang="kk">KZ</a>
+        </div>
+        <a class="btn btn-primary btn-sm whatsapp-btn" href="https://wa.me/77754227619" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          WhatsApp
+        </a>
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile-sheet" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile sheet -->
+  <div id="mobile-sheet" class="mobile-sheet" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <nav aria-label="Mobile main">
+      <a class="nav-link" href="#offer">What we offer</a>
+      <a class="nav-link" href="#how">How we work</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <div class="lang-switcher" aria-label="Language">
+      <a class="lang-opt active" href="/" aria-current="true" hreflang="en">EN</a>
+      <a class="lang-opt" href="/ru/" hreflang="ru">RU</a>
+      <a class="lang-opt" href="/kk/" hreflang="kk">KZ</a>
+    </div>
+    <a class="btn btn-primary whatsapp-btn" href="https://wa.me/77754227619" target="_blank" rel="noopener">
+      WhatsApp Us
     </a>
-    <div class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-<a href="#products">Services</a>
-        <a href="#contact">Contact</a>
-        <div class="lang-switcher">
-            <a href="/" class="lang-btn active" title="English"><span class="fi fi-gb"></span></a>
-            <a href="/ru/" class="lang-btn" title="Русский"><span class="fi fi-ru"></span></a>
-            <a href="/kk/" class="lang-btn" title="Қазақша"><span class="fi fi-kz"></span></a>
-        </div>
-    </div>
-    <button class="hamburger" id="hamburger" aria-label="Open menu">
-        <span></span><span></span><span></span>
-    </button>
-</nav>
+  </div>
 
-<!-- ─── HERO ─── -->
-<section id="hero">
-    <div class="hero-content">
-        <div class="hero-badge">Smart AI-Powered Performance Marketing &amp; Analytics</div>
-        <h1 class="hero-title">
-            Your PPC campaigns,<br><span class="accent">optimised by AI.</span>
-        </h1>
-        <p class="hero-subtitle">
-            We build AI-first, performance marketing workflows for SaaS, B2B, and eCommerce companies that want to <strong style="color: white;">do more with less!</strong>
-        </p>
-        <div class="hero-cta">
-            <a href="#contact" class="btn-primary btn-large">Contact</a>
-            <a href="#products" class="btn-secondary btn-large">Our Services</a>
-        </div>
-    </div>
-</section>
+  <main id="main-content">
 
-<!-- ─── PLATFORMS STRIPE ─── -->
-<div class="platforms-stripe">
-    <div class="platforms-inner">
-        <span class="platforms-label">We run campaigns on</span>
-        <div class="platforms-list">
-            <span>Google Ads</span>
-            <span class="dot">·</span>
-            <span>Meta Ads</span>
-            <span class="dot">·</span>
-            <span>LinkedIn Ads</span>
-            <span class="dot">·</span>
-            <span>ChatGPT Ads</span>
-            <span class="dot">·</span>
-            <span>TikTok Ads</span>
-        </div>
-    </div>
-</div>
+    <!-- ── Hero ── -->
+    <section id="hero">
+      <span id="about"></span>
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <div class="chip">
+              <span class="chip-dot"></span>
+              AI-first marketing — Almaty, Kazakhstan
+            </div>
+            <h1>Stop guessing.<br><span class="mark">Start winning.</span></h1>
+            <p class="lead">We build AI-first performance marketing workflows that cut waste, amplify results, and let your team do more with less.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary whatsapp-btn" href="https://wa.me/77754227619" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                WhatsApp Us
+              </a>
+              <a class="btn btn-secondary" href="#offer">What we offer</a>
+            </div>
+            <div class="built-for">
+              <span class="built-label">Built for:</span>
+              <a class="chip chip-sm" href="#offer-saas">SaaS</a>
+              <a class="chip chip-sm" href="#offer-b2b">B2B</a>
+              <a class="chip chip-sm" href="#offer-ecom">eCommerce</a>
+              <a class="chip chip-sm" href="#offer-content">Content creation</a>
+            </div>
+          </div>
 
-<!-- ─── ABOUT ─── -->
-<section id="about">
-    <div class="about-intro">
-        <div class="section-label">What We Do</div>
-        <h2 class="section-title">We use <span class="accent">AI</span> to make your ads work harder.</h2>
-        <p>Mytheon Technologies is an AI-first marketing company. We combine Claude Skills, custom AI workflows and deep platform expertise to <strong>optimise PPC campaigns at scale</strong>, from creatives and bid strategies to budget allocation and analytics.</p>
-        <a href="#products" class="btn-primary">Our Services</a>
-    </div>
-    <div class="feature-grid">
-        <div class="feature-item">
-            <div class="feature-emoji">🤖</div>
-            <div class="feature-title">AI-First Workflows</div>
-            <div class="feature-desc">Claude Skills and custom AI automations built for your campaign stack.</div>
-        </div>
-        <div class="feature-item">
-            <div class="feature-emoji">📊</div>
-            <div class="feature-title">Real-Time Analytics</div>
-            <div class="feature-desc">Interactive dashboards that turn data into fast, accurate decisions.</div>
-        </div>
-        <div class="feature-item">
-            <div class="feature-emoji">🎯</div>
-            <div class="feature-title">Full-Cycle PPC</div>
-            <div class="feature-desc">Creatives, bids, budgets, and analytics, optimised continuously.</div>
-        </div>
-        <div class="feature-item">
-            <div class="feature-emoji">⚡</div>
-            <div class="feature-title">Done For You</div>
-            <div class="feature-desc">We manage your accounts end-to-end, or consult when you need us.</div>
-        </div>
-    </div>
-
-    <!-- AI Advantage -->
-    <div style="margin-top: 100px; background: var(--dark); border-radius: 24px; padding: 72px 5%; text-align: center; position: relative; overflow: hidden;">
-        <div style="position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(19,70,200,0.2) 0%, transparent 65%); top: 50%; left: 50%; transform: translate(-50%,-50%); pointer-events: none;"></div>
-        <div style="position: relative; z-index: 1;">
-            <div class="section-label" style="color: var(--gold)">The AI Advantage</div>
-            <h2 style="font-size: clamp(28px,4vw,46px); font-weight: 900; color: white; letter-spacing: -1.5px; margin-bottom: 56px; line-height: 1.1;">Do more <span style="color: var(--gold)">with less.</span></h2>
-            <div class="advantage-grid">
-                <div class="advantage-item">
-                    <div class="advantage-icon">🤖</div>
-                    <div class="advantage-title">AI-Native Workflows</div>
-                    <div class="advantage-desc">Powered by Claude Skills and custom automations purpose-built for performance marketing.</div>
+          <div class="hero-card-wrap reveal">
+            <div class="workflow-card">
+              <div class="wc-chip wc-chip-top">AI-powered</div>
+              <div class="wc-header">
+                <span class="wc-title">Performance Workflow</span>
+                <span class="chip chip-sm chip-blue">Active</span>
+              </div>
+              <div class="wc-rows">
+                <div class="wc-row">
+                  <div class="wc-tick">&#10003;</div>
+                  <span class="wc-text">Audience segments updated</span>
+                  <span class="wc-tag">AI</span>
                 </div>
-                <div class="advantage-item">
-                    <div class="advantage-icon">⚡</div>
-                    <div class="advantage-title">Faster Decisions</div>
-                    <div class="advantage-desc">Faster decisions. Smarter spend. More revenue, with AI at the core of every move.</div>
+                <div class="wc-row">
+                  <div class="wc-tick">&#10003;</div>
+                  <span class="wc-text">Ad copy A/B test running</span>
+                  <span class="wc-tag">Auto</span>
                 </div>
-                <div class="advantage-item">
-                    <div class="advantage-icon">🌐</div>
-                    <div class="advantage-title">All PPC Platforms</div>
-                    <div class="advantage-desc">Google · Meta · LinkedIn · ChatGPT · TikTok, full-cycle optimisation across every channel.</div>
+                <div class="wc-row">
+                  <div class="wc-tick">&#10003;</div>
+                  <span class="wc-text">Budget reallocation applied</span>
+                  <span class="wc-tag">AI</span>
                 </div>
+                <div class="wc-row">
+                  <div class="wc-tick">&#10003;</div>
+                  <span class="wc-text">Weekly report generated</span>
+                  <span class="wc-tag">Auto</span>
+                </div>
+              </div>
+              <p class="wc-footer">&#8593; 34% ROAS vs last month</p>
+              <div class="wc-chip wc-chip-bottom">All 5 platforms synced</div>
             </div>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ── Platforms ── -->
+    <div class="platforms-strip">
+      <div class="container">
+        <p class="eyebrow">All PPC Platforms</p>
+        <div class="platforms-cells">
+          <span>Google Ads</span>
+          <span>Meta Ads</span>
+          <span>TikTok Ads</span>
+          <span>LinkedIn Ads</span>
+          <span>Yandex Direct</span>
+        </div>
+      </div>
     </div>
-</section>
 
+    <!-- ── What we offer ── -->
+    <section id="offer">
+      <span id="products"></span>
+      <div class="container">
+        <p class="eyebrow">What we offer</p>
+        <h2>Workflows built<br>for your business</h2>
+        <p class="section-lead">We don't sell generic dashboards. We build bespoke AI-powered systems tailored to how your business actually grows.</p>
 
-<!-- ─── SERVICES ─── -->
-<section id="products">
-    <div class="products-header">
-        <div class="section-label">Our Services</div>
-        <h2 class="section-title">AI-Powered Services Built for <span class="accent">Performance</span></h2>
-    </div>
-    <div class="services-list">
-
-        <div class="service-card-h">
-            <div class="service-main">
-                <div class="product-tag">DO MORE WITH LESS</div>
-                <h3 class="product-name">AI PPC <span>Optimisation</span></h3>
-                <p class="product-desc"><strong>We manage and optimise your paid campaigns</strong> across Google, Meta, LinkedIn, ChatGPT, and TikTok Ads using AI-first workflows, from creative strategy and bid management to full budget optimisation.</p>
-                <a href="#contact" class="product-link">Contact Us →</a>
+        <div class="offer-grid">
+          <div class="offer-card reveal" id="offer-saas">
+            <div class="icon-tile tile-blue" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
             </div>
-            <div class="service-features-panel">
-                <h4>What's Included</h4>
-                <ul>
-                    <li>Google Ads management & optimisation</li>
-                    <li>Meta Ads creatives and optimisation</li>
-                    <li>LinkedIn & TikTok Ads</li>
-                    <li>ChatGPT Ads</li>
-                    <li>AI-Powered Analytics</li>
-                    <li>Bid strategy & budget optimisation</li>
-                </ul>
+            <span class="offer-label">SaaS</span>
+            <h3>Pipeline-driven growth</h3>
+            <p class="offer-promise">Turn trial signups into paying customers — systematically.</p>
+            <p class="offer-text">We build intent-based targeting, automated nurture sequences, and AI copy systems that move prospects through your funnel faster.</p>
+            <ul class="tick-list">
+              <li>Trial-to-paid conversion workflows</li>
+              <li>Intent signal targeting across channels</li>
+              <li>AI-generated ad variants at scale</li>
+            </ul>
+          </div>
+
+          <div class="offer-card reveal" id="offer-b2b">
+            <div class="icon-tile tile-gold" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
+            <span class="offer-label">B2B</span>
+            <h3>Account-based precision</h3>
+            <p class="offer-promise">Reach decision-makers at target accounts — not random clicks.</p>
+            <p class="offer-text">Account-based marketing workflows with LinkedIn outreach, Google remarketing, and CRM sync that make every dollar count.</p>
+            <ul class="tick-list">
+              <li>Target account list automation</li>
+              <li>LinkedIn + Google ABM workflows</li>
+              <li>CRM-integrated pipeline reporting</li>
+            </ul>
+          </div>
+
+          <div class="offer-card reveal" id="offer-ecom">
+            <div class="icon-tile tile-blue" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+            <span class="offer-label">eCommerce</span>
+            <h3>Revenue-first campaigns</h3>
+            <p class="offer-promise">Scale what sells. Cut what doesn't. Automatically.</p>
+            <p class="offer-text">Dynamic product feeds, automated bidding strategies, and AI-driven creative refresh to keep your ROAS ahead of the curve.</p>
+            <ul class="tick-list">
+              <li>Dynamic shopping feed management</li>
+              <li>Smart bidding with ROAS targets</li>
+              <li>Seasonal campaign automation</li>
+            </ul>
+          </div>
+
+          <div class="offer-card reveal" id="offer-content">
+            <div class="icon-tile tile-gold" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <span class="offer-label">Content creation</span>
+            <h3>AI-powered content at scale</h3>
+            <p class="offer-promise">Your brand voice, multiplied across every channel and format.</p>
+            <p class="offer-text">We build AI content workflows that generate, review, and publish on-brand copy for ads, landing pages, and social — without the bottlenecks.</p>
+            <ul class="tick-list">
+              <li>Ad copy generation pipelines</li>
+              <li>Landing page personalisation</li>
+              <li>Social content calendars — automated</li>
+            </ul>
+          </div>
         </div>
 
-        <div class="service-card-h">
-            <div class="service-main">
-                <div class="product-tag">Data & Insights</div>
-                <h3 class="product-name">AI Marketing <span>Analytics</span></h3>
-                <p class="product-desc"><strong>We build custom AI-powered dashboards and analytics workflows</strong> that transform your marketing data into clear, actionable insights, so you can make accurate decisions, faster.</p>
-                <a href="#contact" class="product-link">Contact Us →</a>
-            </div>
-            <div class="service-features-panel">
-                <h4>What's Included</h4>
-                <ul>
-                    <li>Custom AI-powered dashboards</li>
-                    <li>Cross-platform reporting</li>
-                    <li>Performance insights & recommendations</li>
-                    <li>AI-driven analytics workflows</li>
-                    <li>Real-time data visualisation</li>
-                    <li>Actionable decision support</li>
-                </ul>
-            </div>
+        <p class="offer-footnote">Not sure which fits you? <a class="text-link whatsapp-btn" href="https://wa.me/77754227619" target="_blank" rel="noopener">Let's talk on WhatsApp &#8594;</a></p>
+      </div>
+    </section>
+
+    <!-- ── How we work ── -->
+    <section id="how" class="section-warm">
+      <div class="container">
+        <p class="eyebrow">How we work</p>
+        <h2>From audit to results<br>in three steps</h2>
+        <div class="steps-grid">
+          <div class="step reveal">
+            <div class="step-num">1</div>
+            <h3>Discover &amp; audit</h3>
+            <p>We map your current marketing stack, identify leaks in the funnel, and spot where AI can unlock the most value — fast.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">2</div>
+            <h3>Build &amp; integrate</h3>
+            <p>We design and build your AI-powered workflow — from audience targeting to reporting — and integrate it cleanly with your existing tools.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">3</div>
+            <h3>Optimise &amp; grow</h3>
+            <p>We monitor performance, run experiments, and continuously refine the system so your results keep improving over time.</p>
+          </div>
         </div>
+      </div>
+    </section>
 
+    <!-- ── Benefits ── -->
+    <div class="benefits-section">
+      <div class="container">
+        <div class="benefits-panel reveal">
+          <h2>Do more with less</h2>
+          <div class="benefits-grid">
+            <div class="benefit">
+              <strong>Less manual work</strong>
+              <p>Automate repetitive tasks — bid adjustments, reporting, copy updates — and free your team for strategy.</p>
+            </div>
+            <div class="benefit">
+              <strong>Faster decisions</strong>
+              <p>AI surfaces insights in real time so you act on data, not gut feeling.</p>
+            </div>
+            <div class="benefit">
+              <strong>Lower cost per result</strong>
+              <p>Precision targeting and smart bidding cut wasted spend across every channel.</p>
+            </div>
+            <div class="benefit">
+              <strong>Scale without headcount</strong>
+              <p>Grow campaigns and content output without growing your team proportionally.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-</section>
 
-<!-- ─── CONTACT ─── -->
-<section id="contact">
-    <div class="contact-grid">
-        <div class="contact-left">
-            <div class="section-label" style="color: var(--gold)">Contact</div>
-            <h2 class="section-title">Do more <span class="accent">with less.</span></h2>
-            <p>Reach out via WhatsApp and let's talk about your campaigns.</p>
-            <a href="https://wa.me/77754227619" target="_blank" rel="noopener" class="whatsapp-btn">
-                <span>💬</span> WhatsApp
+    <!-- ── Projects ── -->
+    <section id="projects" class="section-warm">
+      <div class="container">
+        <p class="eyebrow">Our projects</p>
+        <h2>Recent work</h2>
+        <p class="section-lead">A selection of AI-powered marketing systems we've built for clients across Kazakhstan and beyond.</p>
+
+        <div class="projects-grid">
+          <div class="project-card reveal">
+            <div class="project-tile tile-pdf">AI Reports</div>
+            <div class="project-body">
+              <span class="status-chip chip-live">Live</span>
+              <h3>Automated Performance Reports</h3>
+              <p>AI-generated weekly performance PDF reports delivered to clients automatically — zero manual effort, complete brand consistency.</p>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <div class="project-tile tile-almaty">Almaty</div>
+            <div class="project-body">
+              <span class="status-chip chip-live">Live</span>
+              <h3>Almaty eCommerce Scale-up</h3>
+              <p>Full-funnel Google + Meta workflow for a local eCommerce brand. 3x ROAS improvement in 90 days with AI bidding and creative automation.</p>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <div class="project-tile tile-astana">B2B SaaS</div>
+            <div class="project-body">
+              <span class="status-chip chip-soon">In progress</span>
+              <h3>B2B SaaS Pipeline Workflow</h3>
+              <p>Account-based marketing system for a Kazakh SaaS company — LinkedIn targeting, CRM sync, and AI-written ad copy at scale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact ── -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="contact-left reveal">
+            <p class="eyebrow">Get in touch</p>
+            <h2>Ready to do<br>more with less?</h2>
+            <p>Tell us about your business and we'll show you exactly how an AI-first workflow could change your numbers.</p>
+            <a class="btn btn-primary whatsapp-btn" href="https://wa.me/77754227619" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              WhatsApp Us
             </a>
-        </div>
-    </div>
-</section>
+          </div>
 
-<!-- ─── FOOTER ─── -->
-<footer>
-    <div class="footer-top">
+          <div class="contact-card reveal">
+            <div class="contact-row">
+              <div class="icon-tile tile-blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <a class="contact-value whatsapp-btn" href="https://wa.me/77754227619" target="_blank" rel="noopener">+7 775 422 7619</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="icon-tile tile-gold" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Address</span>
+                <span class="contact-value">133/1 Gagarin Avenue, Almaty</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="icon-tile tile-blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Company</span>
+                <span class="contact-value">Mytheon Technologies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Floating WA pill ── -->
+  <a id="wa-pill" class="wa-pill whatsapp-btn" href="https://wa.me/77754227619" target="_blank" rel="noopener" aria-label="Contact us on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    WhatsApp
+  </a>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
         <div class="footer-brand">
-            <div class="footer-brand-name">MYTHEON TECHNOLOGIES</div>
-            <p class="footer-brand-desc">AI-first performance marketing for SaaS, B2B, and eCommerce. We optimise your PPC campaigns at scale using AI workflows, from creatives and bid strategies to analytics and attribution.</p>
+          <div class="footer-logo">
+            <div class="logo-mark" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                <path d="M11 2L19.5 7V15L11 20L2.5 15V7L11 2Z" fill="white" fill-opacity=".95"/>
+              </svg>
+            </div>
+            <a href="/" aria-label="Mytheon Technologies — home"><span>MYTHEON TECHNOLOGIES</span></a>
+          </div>
+          <p class="footer-blurb">AI-first performance marketing workflows for SaaS, B2B, eCommerce and content creation.</p>
         </div>
         <div class="footer-col">
-            <h5>Company</h5>
-            <a href="#about">About</a>
-            <a href="#products">Services</a>
-            <a href="#contact">Contact</a>
-            <a href="/privacy-policy/">Privacy Policy</a>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#offer-saas">SaaS Growth</a></li>
+            <li><a href="#offer-b2b">B2B Precision</a></li>
+            <li><a href="#offer-ecom">eCommerce</a></li>
+            <li><a href="#offer-content">Content AI</a></li>
+          </ul>
         </div>
         <div class="footer-col">
-            <h5>Contact</h5>
-            <a href="https://wa.me/77754227619" target="_blank" rel="noopener">WhatsApp</a>
-            <p>133/1 Gagarin Avenue<br>Almaty, Kazakhstan</p>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#how">How we work</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
         </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Language</h4>
+          <ul>
+            <li><a href="/" hreflang="en">English</a></li>
+            <li><a href="/ru/" hreflang="ru">&#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081;</a></li>
+            <li><a href="/kk/" hreflang="kk">&#1178;&#1072;&#1079;&#1072;&#1179;&#1096;&#1072;</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
     <div class="footer-bottom">
-        <div class="footer-text">© 2026 <strong>MYTHEON TECHNOLOGIES</strong>. All rights reserved.</div>
-        <div class="footer-text">Made with ❤️ in Kazakhstan</div>
+      <div class="container footer-bottom-inner">
+        <span>&#169; <span class="js-year">2026</span> Mytheon Technologies. All rights reserved.</span>
+        <span>Almaty, Kazakhstan</span>
+      </div>
     </div>
-</footer>
+    <div class="footer-ghost" aria-hidden="true">MYTHEON</div>
+  </footer>
 
-<script>
-    const hamburger = document.getElementById('hamburger');
-    const navLinks  = document.getElementById('navLinks');
-    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
-    navLinks.querySelectorAll('a').forEach(link =>
-        link.addEventListener('click', () => navLinks.classList.remove('open'))
-    );
-</script>
-
+  <script src="/main.js"></script>
 </body>
 </html>
