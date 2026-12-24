@@ -38,12 +38,12 @@
 
 /* ── Tokens ── */
 :root {
-  --canvas: #F7F4EE;
+  --canvas: #F8F9FF;
   --surface: #FFFFFF;
-  --surface-warm: #EFEAE0;
+  --surface-warm: #EEF1FA;
   --ink: #0A1628;
   --ink-muted: #465466;
-  --border: #EADFCE;
+  --border: #DCE2F0;
   --blue: #1346C8;
   --blue-deep: #0D3496;
   --blue-soft: #E6ECFB;
@@ -51,8 +51,8 @@
   --gold-soft: #FBF0D9;
   --gold-text: #9A6500;
   --navy: #0A1628;
-  --shadow: 0 1px 2px rgba(96,64,16,.05), 0 8px 24px rgba(96,64,16,.08);
-  --shadow-lg: 0 2px 4px rgba(96,64,16,.06), 0 18px 44px rgba(96,64,16,.16);
+  --shadow: 0 1px 2px rgba(20,40,96,.04), 0 8px 24px rgba(20,40,96,.08);
+  --shadow-lg: 0 2px 4px rgba(20,40,96,.05), 0 18px 44px rgba(20,40,96,.13);
   --radius-card: 20px;
   --radius-panel: 28px;
   --radius-tile: 14px;
