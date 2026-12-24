@@ -523,6 +523,49 @@ nav ul.nav-links {
 .wc-chip-top { top: -12px; right: 16px; }
 .wc-chip-bottom { bottom: -12px; left: 16px; }
 
+/* ── Results card (hero) ── */
+.results-card {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-lg);
+  padding: 32px 28px 24px;
+}
+.results-card__label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 24px;
+}
+.results-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 20px;
+  margin-bottom: 24px;
+}
+.results-stat { display: flex; flex-direction: column; gap: 4px; }
+.results-num {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--blue);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.results-desc {
+  font-size: 13px;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+.results-card__platforms {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  letter-spacing: .02em;
+}
+
 /* ── Platforms strip ── */
 .platforms-strip {
   border-top: 1px solid var(--border);
