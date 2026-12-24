@@ -202,6 +202,7 @@ header {
   justify-content: center;
   flex-shrink: 0;
 }
+.logo-mark img { filter: brightness(0) invert(1); }
 .wordmark {
   font-size: 15px;
   font-weight: 700;
@@ -861,7 +862,7 @@ footer {
   gap: 10px;
   margin-bottom: 12px;
 }
-.footer-brand .footer-logo img { opacity: .9; }
+.footer-brand .footer-logo img { opacity: .9; filter: brightness(0) invert(1); }
 .footer-brand .footer-logo span {
   font-size: 15px;
   font-weight: 700;
