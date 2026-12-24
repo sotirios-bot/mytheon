@@ -1,31 +1,45 @@
 # Mytheon Technologies
 
-> Mytheon Technologies is an AI-first performance marketing and analytics agency serving SaaS, B2B, and eCommerce companies globally.
+> Mytheon Technologies builds AI marketing workflows for SaaS, B2B, eCommerce and content creation, helping companies do more with less.
 
-## About
+## What we do
 
-Mytheon Technologies helps businesses do more with less by applying AI automation to their paid advertising and analytics. We run and optimise PPC campaigns across Google Ads, Meta Ads, LinkedIn Ads, ChatGPT Ads, and TikTok Ads — combining AI-native workflows, real-time data, and full-service execution.
+We build and run the workflows behind ads, analytics and content. A workflow is a repeatable process, powered by AI, that takes a marketing job from data to action: research, ads, budgets, reporting and content. We are an AI-first marketing company and combine Claude Skills, custom AI workflows and deep platform expertise.
 
-## Services
+## What we offer
 
-- **AI PPC Optimisation**: Full-cycle paid advertising management powered by AI — campaign setup, bidding, creative testing, and ongoing optimisation across all major ad platforms.
-- **AI Marketing Analytics**: Real-time reporting, attribution modelling, and performance insights that turn ad data into decisions.
+- [SaaS](https://www.mytheon.co/#saas): More trials and paid subscriptions from the same budget. We connect ad platforms to trial and subscription data, so budget follows the campaigns that bring paying customers.
+- [B2B](https://www.mytheon.co/#b2b): Better leads, not just more leads. We track lead quality, feed it back to the ad platforms and show which campaign each qualified lead came from.
+- [eCommerce](https://www.mytheon.co/#ecommerce): More revenue from the same ad spend. We find the products and campaigns that pay back, move budget towards them and keep fresh ads in rotation.
+- [Content creation](https://www.mytheon.co/#content): More good content from the same team. We turn one idea into many formats, keep the tone consistent and prepare content to be found in search and in AI answers.
+
+## How we work
+
+1. Map: we look at accounts, data and how the team works today, and list what to automate first.
+2. Build: we build the workflow with Claude Skills, custom automations and dashboards, connected to the platforms already in use.
+3. Run: we run it end to end, or hand it over and support the team.
+
+## Platforms we work on
+
+Google Ads, Meta Ads, LinkedIn Ads, ChatGPT Ads, TikTok Ads
+
+## Our projects
+
+- [PDFConvertMe](https://www.pdfconvertme.com/): Free online PDF tools with no sign-up. 20+ tools in 18 languages.
+- Best in Almaty: city guide to Almaty, Kazakhstan. Launching soon.
+- Best in Astana: city guide to Astana, Kazakhstan. Launching soon.
 
 ## Pages
 
-- [Home (English)](https://www.mytheon.co/): Company overview, services, and contact information.
-- [Home (Russian)](https://www.mytheon.co/ru/): Russian-language version of the homepage.
-- [Home (Kazakh)](https://www.mytheon.co/kk/): Kazakh-language version of the homepage.
-- [Privacy Policy](https://www.mytheon.co/privacy-policy/): Privacy policy for Mytheon Technologies services.
-- [Privacy Policy (Russian)](https://www.mytheon.co/privacy-policy/ru/): Russian-language privacy policy.
-- [Privacy Policy (Kazakh)](https://www.mytheon.co/privacy-policy/kk/): Kazakh-language privacy policy.
-
-## Ad Platforms We Work With
-
-Google Ads, Meta Ads (Facebook & Instagram), LinkedIn Ads, ChatGPT Ads, TikTok Ads
+- [Home (English)](https://www.mytheon.co/)
+- [Home (Russian)](https://www.mytheon.co/ru/)
+- [Home (Kazakh)](https://www.mytheon.co/kk/)
+- [Privacy Policy](https://www.mytheon.co/privacy-policy/)
+- [Privacy Policy (Russian)](https://www.mytheon.co/privacy-policy/ru/)
+- [Privacy Policy (Kazakh)](https://www.mytheon.co/privacy-policy/kk/)
 
 ## Contact
 
 - WhatsApp: +7 775 422 7619
 - Address: 133/1 Gagarin Avenue, Almaty, Kazakhstan
-- Website: https://www.mytheon.co/
+- Languages: English, Russian, Kazakh
