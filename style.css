@@ -414,7 +414,7 @@ nav ul.nav-links {
 }
 @media (max-width: 1024px) {
   .hero-inner { grid-template-columns: 1fr; gap: 48px; }
-  .hero-card-wrap { order: -1; }
+  .hero-card-wrap { order: 1; }
 }
 .hero-text { max-width: 620px; }
 .hero-text .chip { margin-bottom: 24px; }
