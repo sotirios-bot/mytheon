@@ -23,9 +23,10 @@ We build and run the workflows behind ads, analytics and content. A workflow is 
 
 Google Ads, Meta Ads, LinkedIn Ads, ChatGPT Ads, TikTok Ads
 
-## Our projects
+## Projects we work on
 
 - [PDFConvertMe](https://www.pdfconvertme.com/): Free online PDF tools with no sign-up. 20+ tools in 18 languages.
+- [XYZ Lab](https://xyzlab.com/): Performance marketing training and campaign management for SaaS, eCommerce and lead generation companies.
 - Best in Almaty: city guide to Almaty, Kazakhstan. Launching soon.
 - Best in Astana: city guide to Astana, Kazakhstan. Launching soon.
 

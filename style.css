@@ -123,7 +123,7 @@ section[id], .anchor { scroll-margin-top: var(--header-h); }
 .anchor { position: absolute; top: 0; }
 .band { background: var(--tint); }
 .section-head { max-width: 700px; }
-.section-head .lead { margin-top: 16px; }
+.section-head .lead { margin-top: 16px; text-wrap: pretty; }
 
 /* ── Header ── */
 .site-header {
@@ -460,27 +460,15 @@ a.chip:hover { background: var(--blue-soft); border-color: var(--blue); color: v
 }
 
 /* ── Projects ── */
-.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
-@media (max-width: 860px) { .projects { grid-template-columns: minmax(0, 1fr); } }
-.project-card { display: flex; flex-direction: column; overflow: hidden; }
-.project-tile {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 16 / 9;
-  padding: 16px;
-  font-size: 28px;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-  text-align: center;
-}
-@media (max-width: 860px) { .project-tile { aspect-ratio: 16 / 7; } }
-.tile-pdf { background: #DDF3E8; color: #0B6B50; }
-.tile-almaty { background: var(--tint-strong); color: var(--blue-deep); }
-.tile-astana { background: var(--blue); color: #fff; }
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
+@media (max-width: 680px) { .projects { grid-template-columns: minmax(0, 1fr); } }
+.project-card { position: relative; display: flex; flex-direction: column; overflow: hidden; }
+.project-shot { background: var(--tint-strong); border-bottom: 1px solid var(--border); }
+.project-shot img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.card-link::after { content: ''; position: absolute; inset: 0; }
 .project-body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
 .project-body h3 { margin-top: 2px; }
-.project-copy { margin: 8px 0 18px; font-size: 16px; line-height: 1.6; color: var(--ink-muted); }
+.project-copy { text-wrap: pretty; margin: 8px 0 18px; font-size: 16px; line-height: 1.6; color: var(--ink-muted); }
 .project-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: auto; }
 .project-foot .text-link { padding: 8px 0; }
 .status { padding: 4px 12px; border-radius: var(--radius-pill); font-size: 13px; font-weight: 600; line-height: 1.5; }
