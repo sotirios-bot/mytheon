@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.mytheon.co/sitemap.xml
+Sitemap: https://mytheon.co/sitemap.xml
